@@ -1,0 +1,39 @@
+{
+  "status": "production test; native matrix interpretation of approved concept, not final exported PNG",
+  "cell": [
+    24,
+    24
+  ],
+  "hero": {
+    "native": [
+      18,
+      20
+    ],
+    "ground": [
+      9,
+      20
+    ],
+    "directions": [
+      "front",
+      "back",
+      "side"
+    ],
+    "frames": [
+      "idle",
+      "walk"
+    ],
+    "equipment": [
+      "hand_main",
+      "hand_off"
+    ],
+    "scarf": "blue"
+  },
+  "pudding": {
+    "preserved": true
+  },
+  "arch": {
+    "collision": "existing wall footprint",
+    "pass": "open floor",
+    "occlusion": "crown foreground"
+  }
+}
